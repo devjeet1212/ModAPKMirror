@@ -79,7 +79,11 @@ export default function AppCard({
           <div className="text-xs text-primary font-medium">
             {modType}
           </div>
-          <Button className="w-full" data-testid={`button-download-${name.toLowerCase().replace(/\s/g, '-')}`}>
+          <Button 
+            className="w-full" 
+            data-testid={`button-download-${name.toLowerCase().replace(/\s/g, '-')}`}
+            onClick={() => window.open('https://getmodsapk.com/', '_blank')}
+          >
             <Download className="mr-2 h-4 w-4" />
             Download
           </Button>

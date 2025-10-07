@@ -51,7 +51,12 @@ export default function FeaturedCard({
           </div>
         </div>
         
-        <Button size="sm" className="self-center" data-testid={`button-download-featured-${name.toLowerCase().replace(/\s/g, '-')}`}>
+        <Button 
+          size="sm" 
+          className="self-center" 
+          data-testid={`button-download-featured-${name.toLowerCase().replace(/\s/g, '-')}`}
+          onClick={() => window.open('https://getmodsapk.com/', '_blank')}
+        >
           <Download className="mr-2 h-4 w-4" />
           Download
         </Button>
